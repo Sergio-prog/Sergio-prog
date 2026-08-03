@@ -35,4 +35,4 @@ NodeJS/Python frontend and backend | Web3 builder
 
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=Sergio-prog&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&disable_animations=true" alt="GitHub stats" /> <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sergio-prog&layout=compact&langs_count=6&exclude_repo=PryvID&theme=github_dark&hide_border=true&disable_animations=true" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=Sergio-prog&theme=github-dark-blue&hide_border=true&disable_animations=true" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Sergio-prog&theme=github-dark-blue&hide_border=true&disable_animations=true&v=2" alt="Contribution streak" />
