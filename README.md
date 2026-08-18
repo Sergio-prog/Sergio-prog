@@ -5,7 +5,7 @@ NodeJS/Python frontend and backend | Web3 builder
 - 💼 Backend @ [Finup](https://www.finup.io/en) (fintech, virtual cards)
 - 🏆 7x hackathon winner (5 Ethereum, 1 TON, 1 Solana)
 - 🌐 [serhiifotex.dev](https://serhiifotex.dev) · [X](https://x.com/0xFotex) · [Telegram](https://t.me/fotex_24)
-- 📄 CV: [PDF](https://serhiifotex.dev/cv.pdf)
+- 📄 CV: [Markdown](https://github.com/Sergio-prog/Sergio-prog/blob/main/CV.md) · [PDF](https://serhiifotex.dev/cv.pdf)
 
 ## Stack
 
