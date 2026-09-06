@@ -20,13 +20,13 @@ NodeJS/Python frontend and backend | Web3 builder
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 
-## Building
+## Selected projects
 
 | Project | What it is |
 | --- | --- |
-| [chainq](https://github.com/Sergio-prog/chainq) | ⛓️ One CLI for the crypto world — built for AI agents, pleasant for humans |
-| [recast](https://github.com/Sergio-prog/recast) | 🔃 Workbench for developer daily stuff — images, video, audio, archives, media downloader |
-| [fram](https://github.com/Sergio-prog/fram) | 🖼️ Easy-to-use tool for editing images/videos right in your CLI |
-| [BetterGasPrice](https://github.com/Sergio-prog/BetterGasPrice) | ⛽ Gas prices and estimates across different networks |
-| [finance-tracker](https://github.com/Sergio-prog/finance-tracker) | 💸 Personal finance tracker — expenses, income and subscriptions with charts |
-| [serhiifotex.dev](https://github.com/Sergio-prog/serhiifotex.dev) | 🧑‍💻 Personal portfolio — blog, CV and contact links |
+| [chainq](https://github.com/Sergio-prog/chainq) | ⛓️ Web3 CLI for agents and humans — prices, wallets, DeFi, perps, transactions, RPC and EVM utilities |
+| [fram](https://github.com/Sergio-prog/fram) | 🖼️ Terminal-first media workshop for image and video editing, with automation support |
+| [ghosttype](https://github.com/Sergio-prog/ghosttype) | 👻 TUI font and theme picker for Ghostty with inline rendered font specimens |
+| [recast](https://github.com/Sergio-prog/recast) | 🔃 Self-hosted developer toolbench for conversion, PDFs, media, screenshots, network tools and more |
+| [Nowsee](https://github.com/Sergio-prog/Nowsee) | 🎶 Native macOS visualizer for anything playing through the system audio output |
+| [finance-tracker](https://github.com/Sergio-prog/finance-tracker) | 💸 Self-hosted personal finance tracker for expenses, income and subscriptions |
