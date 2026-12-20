@@ -49,17 +49,15 @@ Fintech card company providing virtual cards for digital businesses with crypto-
 
 ## Skills
 
-- **Languages:** Python, TypeScript, Solidity
+- **Languages:** Python, TypeScript, Golang, Solidity
 - **Backend:** Django, Flask, FastAPI, NestJS, Hono, Express.js, tRPC; TypeORM, Django ORM, Drizzle, SQLAlchemy, Flyway, Alembic; Kafka, Celery; REST, GraphQL, RPC, gRPC, WebSocket
-- **Frontend:** React, Next.js, Remix, Vite, Tailwind CSS, UnoCSS, TanStack
+- **Frontend:** React, Next.js, Remix, Vite, Tailwind CSS, TanStack
 - **Databases:** PostgreSQL, MySQL, MongoDB, Redis
-- **DevOps:** Docker Compose, GitHub Actions, Nginx, AWS
-- **Smart contracts:** Solidity, Hardhat, Truffle, Foundry, OpenZeppelin, Chainlink (VRF, Oracles), EigenLayer
-- **Data & observability:** Excel/CSV, Telegram bots, Pandas, Matplotlib, Sentry, Grafana, Prometheus, Grafana Loki
-- **Project management:** Jira, Notion, Linear
-- **Other:** Linux terminal, Git, Telegram bots, Discord bots, complex LLM workflows, AI tools, Photoshop, Figma
+- **DevOps:** Docker Compose, Kubernetes, GitHub Actions, Nginx, AWS
+- **Smart contracts:** Solidity, Hardhat, Truffle, Foundry, OpenZeppelin, Chainlink (VRF and Oracles), EigenLayer
+- **Data & observability:** Telegram bots, Pandas, Matplotlib, Sentry, Grafana, Prometheus, Grafana Loki
 - **Soft skills:** Critical thinking, problem-solving, teamwork, communication, proactiveness, fast delivery
-- **Languages:** English (B1), Ukrainian (C2), Russian (C2)
+- **Languages:** English (B1), Ukrainian (C2), Russian (C2), Polish (A1)
 
 ## Certificates
 
@@ -68,6 +66,5 @@ Fintech card company providing virtual cards for digital businesses with crypto-
 ## Additional information
 
 - Winner of five Ethereum (EthKyiv), one TON, and one Solana Colosseum hackathon: TerminalX (TON), Orius Finance, govAI, QuestHook, SentiAI, and AImpact.dev (Solana).
-- Planning to attend university in Poland, Germany, or Austria.
 - Technical and non-technical writer; runs a Web3 Telegram channel and an active X account.
 - Actively involved in cryptocurrency and stock markets.
