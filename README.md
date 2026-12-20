@@ -19,14 +19,3 @@ NodeJS/Python frontend and backend | Web3 builder
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-
-## Selected projects
-
-| Project | What it is |
-| --- | --- |
-| [chainq](https://github.com/Sergio-prog/chainq) | ⛓️ Web3 CLI for agents and humans — prices, wallets, DeFi, perps, transactions, RPC and EVM utilities |
-| [fram](https://github.com/Sergio-prog/fram) | 🖼️ Terminal-first media workshop for image and video editing, with automation support |
-| [ghosttype](https://github.com/Sergio-prog/ghosttype) | 👻 TUI font and theme picker for Ghostty with inline rendered font specimens |
-| [recast](https://github.com/Sergio-prog/recast) | 🔃 Self-hosted developer toolbench for conversion, PDFs, media, screenshots, network tools and more |
-| [Nowsee](https://github.com/Sergio-prog/Nowsee) | 🎶 Native macOS visualizer for anything playing through the system audio output |
-| [finance-tracker](https://github.com/Sergio-prog/finance-tracker) | 💸 Self-hosted personal finance tracker for expenses, income and subscriptions |
